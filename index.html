@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HB Airline - Volando con estilo y elegancia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>HB Airline</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Sobre Nosotros</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Volando con estilo, elegancia y confianza</h2>
+            <p>Descubre una nueva forma de volar, diseñada por y para mujeres fuertes</p>
+            <a href="#reservas" class="btn-primary">Reserva tu vuelo</a>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>En HB Airline, hemos roto barreras al convertirnos en la primera aerolínea que opera exclusivamente con un equipo femenino. Nuestra misión es ofrecer una experiencia de vuelo excepcional, segura y cómoda, mientras empoderamos a mujeres en la industria de la aviación.</p>
+                    <p>Nuestro equipo está formado por profesionales altamente calificadas que comparten una pasión por la excelencia en el servicio y la innovación en los viajes aéreos.</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-img"></div>
+                        <h4>Piloto</h4>
+                        <p>Comandante</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-img"></div>
+                        <h4>Azafata</h4>
+                        <p>Tripulación de Cabina</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-img"></div>
+                        <h4>Ingeniera</h4>
+                        <p>Mantenimiento</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinos -->
+    <section id="destinos" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Nuestros Destinos</h2>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-img" style="background-image: url('../image/Paris.png');">
+                        <div class="price">$359</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>París, Francia</h3>
+                        <p>La ciudad del amor te espera con sus encantadores paisajes y cultura inigualable.</p>
+                        <a href="#reservas" class="btn-secondary">Reservar Ahora</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-img" style="background-image: url('../image/NewYork.png');">
+                        <div class="price">$459</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Nueva York, USA</h3>
+                        <p>La ciudad que nunca duerme, llena de energía y posibilidades infinitas.</p>
+                        <a href="#reservas" class="btn-secondary">Reservar Ahora</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-img" style="background-image: url('../image/Tokio.png');">
+                        <div class="price">$389</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Tokio, Japón</h3>
+                        <p>Una mezcla fascinante de tradición y modernidad en el corazón de Asia.</p>
+                        <a href="#reservas" class="btn-secondary">Reservar Ahora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservas" class="booking">
+        <div class="container">
+            <h2 class="section-title">Reserva tu Vuelo</h2>
+            <div class="booking-form-container">
+                <form class="booking-form">
+                    <div class="form-group">
+                        <label for="from">Origen</label>
+                        <select id="from" name="from" required>
+                            <option value="">Selecciona una ciudad</option>
+                            <option value="mexico">Ciudad de México</option>
+                            <option value="monterrey">Monterrey</option>
+                            <option value="guadalajara">Guadalajara</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="to">Destino</label>
+                        <select id="to" name="to" required>
+                            <option value="">Selecciona un destino</option>
+                            <option value="paris">París, Francia</option>
+                            <option value="ny">Nueva York, USA</option>
+                            <option value="tokyo">Tokio, Japón</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="departure">Fecha de Salida</label>
+                        <input type="date" id="departure" name="departure" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passengers">Pasajeros</label>
+                        <input type="number" id="passengers" name="passengers" min="1" value="1" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Buscar Vuelos</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen nuestros pasajeros</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"La mejor experiencia de vuelo que he tenido. El personal es increíblemente atento y profesional."</p>
+                        <div class="testimonial-author">
+                            <div class="author-img" style="background-image: url('https://randomuser.me/api/portraits/women/32.jpg');"></div>
+                            <div class="author-info">
+                                <h4>Ana Martínez</h4>
+                                <p>Viajera frecuente</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Me sentí segura y cómoda durante todo el viaje. Definitivamente volveré a volar con HB Airline."</p>
+                        <div class="testimonial-author">
+                            <div class="author-img" style="background-image: url('https://randomuser.me/api/portraits/women/44.jpg');"></div>
+                            <div class="author-info">
+                                <h4>Laura Sánchez</h4>
+                                <p>Ejecutiva</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Excelente servicio a bordo. La atención al detalle y la comodidad superaron mis expectativas."</p>
+                        <div class="testimonial-author">
+                            <div class="author-img" style="background-image: url('https://randomuser.me/api/portraits/women/68.jpg');"></div>
+                            <div class="author-info">
+                                <h4>María González</h4>
+                                <p>Bloguera de viajes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title">Contáctanos</h2>
+                    <p>¿Tienes alguna pregunta o comentario? Nos encantaría saber de ti.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <p>+52 55 1234 5678</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>info@hbairline.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Av. Paseo de la Reforma 505, Ciudad de México</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Asunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <h3>HB Airline</h3>
+                    </div>
+                    <h2>Volando con estilo, elegancia y confianza. La primera aerolínea operada exclusivamente por mujeres.</h2>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#reservas">Reservas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+52 55 1234 5678</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@hbairline.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2025</span> HB Airline. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
